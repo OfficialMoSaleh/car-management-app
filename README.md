@@ -1,54 +1,29 @@
-# Car Management Application
+# Car Management
 
-A React-based application to manage a list of cars with features such as adding, editing, deleting, searching, and sorting cars. The application also uses **localStorage** to persist data, ensuring that cars are saved even after a page refresh.
+React app to add, edit, delete, search and sort a list of cars. Data is saved in localStorage.
 
----
+**Live demo:** https://car-management23.vercel.app/
 
 ## Features
 
-- **Add New Cars**: Add car details such as model, price, color, manufacture date, and an optional image.
-- **Edit Cars**: Update the details of existing cars.
-- **Delete Cars**: Remove selected cars from the list.
-- **Search Cars**: Search cars by model name in real time.
-- **Bulk Actions**: Select multiple cars to delete them in one action.
-- **Data Persistence**: Cars are saved in **localStorage** to retain data across page reloads.
+- Add and edit cars (model, price, color, date, image)
+- Real-time search by model and sorting
+- Bulk delete of selected cars
+- Data persists after refresh
 
----
+## Tech stack
 
-## Tech Stack
+React · Vite · Material UI · Redux Toolkit
 
-### Frontend
-- **React**: Component-based UI development.
-- **Material-UI (MUI)**: Pre-designed UI components for a modern look.
-- **React-Redux**: State management for managing car data efficiently.
-- **React Hot Toast**: Notifications for user feedback.
+## Run locally
 
-### Utilities
-- **uuid**: Generate unique IDs for each car.
-- **localStorage**: Persist data locally in the browser.
+```bash
+git clone https://github.com/OfficialMoSaleh/car-management-app.git
+cd car-management-app
+npm install
+npm run dev
+```
 
----
+## Author
 
-## Installation
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Saleh0987/car-management-app.git
-   cd car-management-app
-   ```
-
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-3. Start the development server:
-   ```bash
-   npm start
-   ```
-
-   ---
-
-   ## Live Link
-
-- https://car-management23.vercel.app/
+Muhammad Saleh · [Portfolio](https://www.muhammadsaleh.site) · [LinkedIn](https://www.linkedin.com/in/muhammadmahfouz/)
